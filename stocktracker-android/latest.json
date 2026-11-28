@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.115",
-    "versionCode":  1795870884,
-    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.115-arm64.apk",
-    "notes":  "- Show each export adjustment as its own account card\n- Close the Windows window promptly after saving its placement\n- Add export adjustments for the bridge\u0027s JSON account values\n- Split Portfolio Blend into ten categories and serve it with account values\n- Remove bridge account aliases"
+    "version":  "1.17.116",
+    "versionCode":  1795878077,
+    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.116-arm64.apk",
+    "notes":  "- Replace the Flutter logo with a KVP icon; keep the total off the car screen"
 }
