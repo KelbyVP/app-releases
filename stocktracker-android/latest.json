@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.114",
-    "versionCode":  1795813250,
-    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.114-arm64.apk",
-    "notes":  "- Let bridge clients ask for accounts by alias, combining shared aliases"
+    "version":  "1.17.115",
+    "versionCode":  1795870884,
+    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.115-arm64.apk",
+    "notes":  "- Show each export adjustment as its own account card\n- Close the Windows window promptly after saving its placement\n- Add export adjustments for the bridge\u0027s JSON account values\n- Split Portfolio Blend into ten categories and serve it with account values\n- Remove bridge account aliases"
 }
