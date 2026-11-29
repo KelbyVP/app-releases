@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.116",
-    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.116_x64.msix",
+    "version":  "1.17.117",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.117_x64.msix",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/stocktracker-win",
-    "notes":  "- Replace the Flutter logo with a KVP icon; keep the total off the car screen"
+    "notes":  "- Keep the Play listing graphics with the app"
 }
