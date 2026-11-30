@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.83",
-    "setupUrl":  "https://github.com/KelbyVP/app-releases/releases/download/v0.1.83/KelbysChristmas-Setup.exe",
-    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-win/kelbys-christmas.msix",
-    "releaseUrl":  "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.83",
-    "notes":  "A gift idea one person adds for someone else now shows for the other shoppers. The person the gift is for does not see it."
+  "version": "0.1.84",
+  "setupUrl": "https://github.com/KelbyVP/app-releases/releases/download/v0.1.84/KelbysChristmas-Setup.exe",
+  "msixUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-win/kelbys-christmas.msix",
+  "releaseUrl": "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.84",
+  "notes": "Sizes and favorites can list See's candy."
 }
