@@ -1,7 +1,7 @@
 {
-  "version": "0.1.84",
-  "setupUrl": "https://github.com/KelbyVP/app-releases/releases/download/v0.1.84/KelbysChristmas-Setup.exe",
-  "msixUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-win/kelbys-christmas.msix",
-  "releaseUrl": "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.84",
-  "notes": "Sizes and favorites can list See's candy."
+    "version":  "0.1.85",
+    "setupUrl":  "https://github.com/KelbyVP/app-releases/releases/download/v0.1.85/KelbysChristmas-Setup.exe",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-win/kelbys-christmas.msix",
+    "releaseUrl":  "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.85",
+    "notes":  "Kelby\u0027s Christmas 0.1.85"
 }
