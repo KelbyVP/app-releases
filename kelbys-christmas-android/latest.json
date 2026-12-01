@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.90",
-    "versionCode":  1796112026,
+    "version":  "0.1.91",
+    "versionCode":  1796116882,
     "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-    "notes":  "See\u0027s flavors open in a picker so the profile stays short.",
+    "notes":  "See\u0027s flavor names stay readable on the phone.",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
