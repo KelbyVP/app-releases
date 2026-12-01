@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.85",
-    "setupUrl":  "https://github.com/KelbyVP/app-releases/releases/download/v0.1.85/KelbysChristmas-Setup.exe",
+    "version":  "0.1.86",
+    "setupUrl":  "https://github.com/KelbyVP/app-releases/releases/download/v0.1.86/KelbysChristmas-Setup.exe",
     "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-win/kelbys-christmas.msix",
-    "releaseUrl":  "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.85",
-    "notes":  "Kelby\u0027s Christmas 0.1.85"
+    "releaseUrl":  "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.86",
+    "notes":  "Every See\u0027s box flavor, with its picture"
 }
