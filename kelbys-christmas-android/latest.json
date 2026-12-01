@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.88",
-    "versionCode":  1796105460,
+    "version":  "0.1.89",
+    "versionCode":  1796111317,
     "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-    "notes":  "Windows buttons work on the first click.",
+    "notes":  "The phone installs this update. See\u0027s photos and profile pictures are in the app.",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
