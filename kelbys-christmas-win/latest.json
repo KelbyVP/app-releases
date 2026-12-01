@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.89",
-    "setupUrl":  "https://github.com/KelbyVP/app-releases/releases/download/v0.1.89/KelbysChristmas-Setup.exe",
+    "version":  "0.1.90",
+    "setupUrl":  "https://github.com/KelbyVP/app-releases/releases/download/v0.1.90/KelbysChristmas-Setup.exe",
     "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-win/kelbys-christmas.msix",
-    "releaseUrl":  "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.89",
-    "notes":  "The phone installs this update. See\u0027s photos and profile pictures are in the app."
+    "releaseUrl":  "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.90",
+    "notes":  "See\u0027s flavors open in a picker so the profile stays short."
 }
