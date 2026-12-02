@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.117",
-    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.117_x64.msix",
+    "version":  "1.17.118",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.118_x64.msix",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/stocktracker-win",
-    "notes":  "- Keep the Play listing graphics with the app"
+    "notes":  "- Keep a known cost basis when a Fidelity re-import shows none"
 }

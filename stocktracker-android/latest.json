@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.117",
-    "versionCode":  1795885251,
-    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.117-arm64.apk",
-    "notes":  "- Keep the Play listing graphics with the app"
+    "version":  "1.17.118",
+    "versionCode":  1796144497,
+    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.118-arm64.apk",
+    "notes":  "- Keep a known cost basis when a Fidelity re-import shows none"
 }
