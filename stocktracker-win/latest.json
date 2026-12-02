@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.118",
-    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.118_x64.msix",
+    "version":  "1.17.119",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.119_x64.msix",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/stocktracker-win",
-    "notes":  "- Keep a known cost basis when a Fidelity re-import shows none"
+    "notes":  "- Keep the portfolio total out of every copy of the car notification"
 }
