@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.94",
-    "versionCode":  1796281626,
+    "version":  "0.1.95",
+    "versionCode":  1796293732,
     "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-    "notes":  "Ask to save Also-for copies if you close the dialog with names checked.",
+    "notes":  "Make the Also-for dialog modal so clicks cannot reach the cards behind it.",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
