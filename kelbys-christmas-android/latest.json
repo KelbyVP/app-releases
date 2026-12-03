@@ -1,7 +1,7 @@
 {
-  "version": "0.1.96",
-  "versionCode": 1796299422,
+  "version": "0.1.97",
+  "versionCode": 1796331521,
   "apkUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-  "notes": "Picture caches follow the data-dir root. ship.ps1 verifies the published app-releases commit through the GitHub API, not the CDN.",
+  "notes": "Server hardening: PocketBase grant and token fixes, safer picture watcher fetches, and the server start script no longer deletes hooks. No change to the app screens.",
   "releaseUrl": "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
