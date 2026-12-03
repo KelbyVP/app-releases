@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.119",
-    "versionCode":  1796216493,
-    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.119-arm64.apk",
-    "notes":  "- Keep the portfolio total out of every copy of the car notification"
+    "version":  "1.17.120",
+    "versionCode":  1796245288,
+    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.120-arm64.apk",
+    "notes":  "- Pin a Portfolio Blend category and highlight its holdings"
 }
