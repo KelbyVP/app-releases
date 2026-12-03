@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.120",
-    "versionCode":  1796245288,
-    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.120-arm64.apk",
-    "notes":  "- Pin a Portfolio Blend category and highlight its holdings"
+    "version":  "1.17.121",
+    "versionCode":  1796302905,
+    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.121-arm64.apk",
+    "notes":  "- Fill recorded sales in from a Fidelity account history import"
 }
