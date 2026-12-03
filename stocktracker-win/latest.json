@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.121",
-    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.121_x64.msix",
+    "version":  "1.17.122",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.122_x64.msix",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/stocktracker-win",
-    "notes":  "- Fill recorded sales in from a Fidelity account history import"
+    "notes":  "- Replace placeholder README with a project overview\n- Warn when a Fidelity history is newer than the account\u0027s lots\n- Ask for Fidelity account history after a Fidelity lots import\n- Record sales an import removed without recording, from account history"
 }
