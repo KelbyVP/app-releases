@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.93",
-    "versionCode":  1796265113,
+    "version":  "0.1.94",
+    "versionCode":  1796281626,
     "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-    "notes":  "Also-for copy dialog: reject empty Save, add Select all and a scroll area, and write copy errors to logs/qt.log.",
+    "notes":  "Ask to save Also-for copies if you close the dialog with names checked.",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
