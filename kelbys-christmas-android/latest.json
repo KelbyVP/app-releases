@@ -1,7 +1,7 @@
 {
-  "version": "0.1.100",
-  "versionCode": 1796350328,
+  "version": "0.1.101",
+  "versionCode": 1796351371,
   "apkUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-  "notes": "Watcher -Apply now stops the old process and starts one new instance so a deploy takes effect. The shopping quiet test no longer depends on an 80 ms wall-clock wait. No change to the app screens.",
+  "notes": "Each test process now gets its own update-cache folder under Qt test mode, so two verify or ship runs at once cannot delete each other's apply-update helper. No change to the app screens or the production updater paths.",
   "releaseUrl": "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
