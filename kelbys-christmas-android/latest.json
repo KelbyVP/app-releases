@@ -1,7 +1,7 @@
 {
-  "version": "0.1.101",
-  "versionCode": 1796351371,
-  "apkUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-  "notes": "Each test process now gets its own update-cache folder under Qt test mode, so two verify or ship runs at once cannot delete each other's apply-update helper. No change to the app screens or the production updater paths.",
-  "releaseUrl": "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
+    "version":  "0.1.102",
+    "versionCode":  1796360572,
+    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
+    "notes":  "The laptop and the phone now keep one shopper\u0027s gifts, stores, and counts together.",
+    "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }

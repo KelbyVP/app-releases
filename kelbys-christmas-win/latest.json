@@ -1,7 +1,7 @@
 {
-  "version": "0.1.101",
-  "setupUrl": "https://github.com/KelbyVP/app-releases/releases/download/v0.1.101/KelbysChristmas-Setup.exe",
-  "msixUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-win/kelbys-christmas.msix",
-  "releaseUrl": "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.101",
-  "notes": "Each test process now gets its own update-cache folder under Qt test mode, so two verify or ship runs at once cannot delete each other's apply-update helper. No change to the app screens or the production updater paths."
+    "version":  "0.1.102",
+    "setupUrl":  "https://github.com/KelbyVP/app-releases/releases/download/v0.1.102/KelbysChristmas-Setup.exe",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-win/kelbys-christmas.msix",
+    "releaseUrl":  "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.102",
+    "notes":  "The laptop and the phone now keep one shopper\u0027s gifts, stores, and counts together."
 }
