@@ -1,7 +1,7 @@
 {
-  "version": "0.1.99",
-  "setupUrl": "https://github.com/KelbyVP/app-releases/releases/download/v0.1.99/KelbysChristmas-Setup.exe",
+  "version": "0.1.100",
+  "setupUrl": "https://github.com/KelbyVP/app-releases/releases/download/v0.1.100/KelbysChristmas-Setup.exe",
   "msixUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-win/kelbys-christmas.msix",
-  "releaseUrl": "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.99",
-  "notes": "The picture watcher can store a photo from a saved copy of a store page that times out or never answers, instead of failing that wish every pass. No change to the app screens."
+  "releaseUrl": "https://github.com/KelbyVP/app-releases/releases/tag/v0.1.100",
+  "notes": "Watcher -Apply now stops the old process and starts one new instance so a deploy takes effect. The shopping quiet test no longer depends on an 80 ms wall-clock wait. No change to the app screens."
 }
