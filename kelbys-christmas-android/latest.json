@@ -1,7 +1,7 @@
 {
-  "version": "0.1.98",
-  "versionCode": 1796344672,
+  "version": "0.1.99",
+  "versionCode": 1796348692,
   "apkUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-  "notes": "Server scripts match production, the picture watcher no longer stops a pass on one slow store page, and the PocketBase stop and restart scripts live in the repo. No change to the app screens.",
+  "notes": "The picture watcher can store a photo from a saved copy of a store page that times out or never answers, instead of failing that wish every pass. No change to the app screens.",
   "releaseUrl": "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
