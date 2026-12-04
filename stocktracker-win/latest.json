@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.122",
-    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.122_x64.msix",
+    "version":  "1.17.123",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.123_x64.msix",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/stocktracker-win",
-    "notes":  "- Replace placeholder README with a project overview\n- Warn when a Fidelity history is newer than the account\u0027s lots\n- Ask for Fidelity account history after a Fidelity lots import\n- Record sales an import removed without recording, from account history"
+    "notes":  "- Keep ZHGIDX\u0027s real basis while Fidelity still exports \"--\" for it\n- Value ZHGIDX at its statement price instead of its cost basis\n- Restore a Drive backup from the sync menu\n- Offer to back up Drive\u0027s copy before an overwrite push\n- Keep a holding\u0027s lots when the Fidelity lots export failed to fetch them\n- Regenerate the changelog for release 1.17.122\n- Add a changelog generated from release tags; fix README benchmark"
 }
