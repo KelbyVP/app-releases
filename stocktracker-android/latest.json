@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.125",
-    "versionCode":  1796389297,
-    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.125-arm64.apk",
-    "notes":  "- Add Fidelity \"Pending Activity\" to the account\u0027s money-market sweep"
+    "version":  "1.17.126",
+    "versionCode":  1796410898,
+    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.126-arm64.apk",
+    "notes":  "- Take an export removal larger than cash from the other buckets\n- Named export adjustment entries, taken out of the exported cash\n- Count Hines Global (ZHGIDX) as cash in the portfolio blend"
 }

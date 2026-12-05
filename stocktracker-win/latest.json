@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.125",
-    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.125_x64.msix",
+    "version":  "1.17.126",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.126_x64.msix",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/stocktracker-win",
-    "notes":  "- Add Fidelity \"Pending Activity\" to the account\u0027s money-market sweep"
+    "notes":  "- Take an export removal larger than cash from the other buckets\n- Named export adjustment entries, taken out of the exported cash\n- Count Hines Global (ZHGIDX) as cash in the portfolio blend"
 }
