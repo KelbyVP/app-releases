@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.126",
-    "versionCode":  1796410898,
-    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.126-arm64.apk",
-    "notes":  "- Take an export removal larger than cash from the other buckets\n- Named export adjustment entries, taken out of the exported cash\n- Count Hines Global (ZHGIDX) as cash in the portfolio blend"
+    "version":  "1.17.127",
+    "versionCode":  1796569298,
+    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.127-arm64.apk",
+    "notes":  "- Option to report funds\u0027 unclassified amounts as large cap"
 }
