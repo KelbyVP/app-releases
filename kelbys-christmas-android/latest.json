@@ -1,7 +1,7 @@
 {
-  "version": "0.1.104",
-  "versionCode": 1796551798,
+  "version": "0.1.105",
+  "versionCode": 1796628990,
   "apkUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-  "notes": "Kelby's Christmas 0.1.104",
+  "notes": "Always-loaded instructions are now the verify command and the ship command.",
   "releaseUrl": "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
