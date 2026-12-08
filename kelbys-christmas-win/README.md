@@ -6,4 +6,4 @@
 - Starts the app when done
 - Later updates apply themselves with no popups
 
-Version **0.1.3**
+Version **0.1.105**
