@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.127",
-    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.127_x64.msix",
+    "version":  "1.17.128",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.128_x64.msix",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/stocktracker-win",
-    "notes":  "- Option to report funds\u0027 unclassified amounts as large cap"
+    "notes":  "- Treat the 23/5 overnight session as extended hours"
 }

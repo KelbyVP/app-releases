@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.127",
-    "versionCode":  1796569298,
-    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.127-arm64.apk",
-    "notes":  "- Option to report funds\u0027 unclassified amounts as large cap"
+    "version":  "1.17.128",
+    "versionCode":  1796994094,
+    "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.128-arm64.apk",
+    "notes":  "- Treat the 23/5 overnight session as extended hours"
 }
