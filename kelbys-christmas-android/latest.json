@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.106",
-    "versionCode":  1796980602,
+    "version":  "0.1.107",
+    "versionCode":  1796982784,
     "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-    "notes":  "Major speed and responsiveness improvements across startup, database, sync, and UI",
+    "notes":  "Fix off-list gift pictures flickering during sync",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
