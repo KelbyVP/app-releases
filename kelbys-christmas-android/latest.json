@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.109",
-    "versionCode":  1797215646,
+    "version":  "0.1.110",
+    "versionCode":  1797416668,
     "apkUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/kelbys-christmas-android/kelbys-christmas.apk",
-    "notes":  "Kelby\u0027s Christmas 0.1.109",
+    "notes":  "Add new-gift wish list alerts, Shopping New badges, and periodic checking",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/kelbys-christmas-android"
 }
