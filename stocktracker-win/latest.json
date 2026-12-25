@@ -1,6 +1,6 @@
 {
-    "version":  "1.17.128",
-    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.128_x64.msix",
+    "version":  "1.17.129",
+    "msixUrl":  "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.129_x64.msix",
     "releaseUrl":  "https://github.com/KelbyVP/app-releases/tree/main/stocktracker-win",
-    "notes":  "- Treat the 23/5 overnight session as extended hours"
+    "notes":  "- fix(release): query X509Store directly for code-signing thumbprint across pwsh/powershell\n- fix(release): import Microsoft.PowerShell.Security before Cert: thumbprint probe under -NoProfile\n- chore: bump kvp-shared.pin to 490b6146b13e\n- fix(drive,bonds,ofx): abort pre-wipe pushes, delete all portfolio siblings, keep full-sale bond coupons, and fix parenthesized OFX negatives\n- chore: ignore _work scratch directory in git and Dart analyzer\n- Fix bond civil-day pricing, Drive/DQ guards, and wipe ledgers\n- Harden importers and Drive reconciliation, anchor annualized metrics to cache clock, clear tool print lints.\n- refactor: decompose portfolio snapshot, results, and home dialogs into focused modules\n- Keep a live note off face value and do not upload over an empty Drive sibling.\n- Clear the analyzer issues in the app and the tests.\n- Price a matured bond at face and keep a newer Drive edit.\n- Lock bond coupons to the chart clock and the purchase clock.\n- Split settings, Drive sync, and the home screen into part libraries.\n- Keep the malformed allocation check on a file that still has lots.\n- Keep XIRR, purchase income, and Drive pulls on the real book.\n- Split the pricing pipeline into session, fetch, and snapshot libraries.\n- Price a coupon note\u0027s final coupon inside its last period."
 }
