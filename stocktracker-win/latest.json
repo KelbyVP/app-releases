@@ -1,6 +1,6 @@
 {
-  "version": "1.17.130",
-  "msixUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.130_x64.msix",
+  "version": "1.17.131",
+  "msixUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-win/KVPStockTracker_1.17.131_x64.msix",
   "releaseUrl": "https://github.com/KelbyVP/app-releases/tree/main/stocktracker-win",
-  "notes": "Price updates no longer freeze while a bond's coupon list is rebuilt."
+  "notes": "- fix(schwab): drop a buy a later sale already used as cover"
 }

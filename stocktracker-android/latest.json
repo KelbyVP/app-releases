@@ -1,6 +1,6 @@
 {
-  "version": "1.17.130",
-  "versionCode": 1798496860,
-  "apkUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.130-arm64.apk",
-  "notes": "Price updates no longer freeze while a bond's coupon list is rebuilt."
+  "version": "1.17.131",
+  "versionCode": 1798630055,
+  "apkUrl": "https://raw.githubusercontent.com/KelbyVP/app-releases/main/stocktracker-android/kvp-stock-tracker-1.17.131-arm64.apk",
+  "notes": "- fix(schwab): drop a buy a later sale already used as cover"
 }
