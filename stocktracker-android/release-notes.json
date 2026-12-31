@@ -1,0 +1,9 @@
+{
+    "releases":  [
+                     {
+                         "version":  "1.17.132",
+                         "versionCode":  1798657288,
+                         "notes":  "- Show what\u0027s new in the Google Play update prompt"
+                     }
+                 ]
+}
